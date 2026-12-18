@@ -1,7 +1,7 @@
 const root=self.registration.scope;
 const prefix='ayd-'+root+'-';
-const version=prefix+'1';
-const files=['index.html','textures.js','icon.png','icon192.png','manifest.json'].map(f=>new URL(f,root).href);
+const version=prefix+'2';
+const files=['index.html','textures.js','icon.png','icon192.png','manifest.json','game-policy.js','game-policy.css','model-source.txt','privacy-policy.html','terms.html','contact.html','delete-data.html','delete-data.js','policy-style.css'].map(f=>new URL(f,root).href);
 self.addEventListener('install',e=>e.waitUntil(caches.open(version).then(c=>c.addAll(files)).then(()=>self.skipWaiting())));
 self.addEventListener('activate',e=>e.waitUntil((async()=>{
  for(const k of await caches.keys())if(k.startsWith(prefix)&&k!==version)await caches.delete(k);
