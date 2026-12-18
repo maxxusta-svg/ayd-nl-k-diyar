@@ -1,0 +1,13 @@
+AYDINLIK DİYAR — HAK SAHİPLİĞİ BİLDİRİMİ
+18 Aralık 2026
+
+Aydınlık Diyar, maxxusta-svg tarafından yayımlanan bir oyun projesidir.
+Geliştiricinin hak sahibi olduğu ve hukukça korunan özgün kod, oyun tasarımı, metin, görsel ve diğer içerik bakımından tüm haklar saklıdır.
+
+Bu projenin GitHub'da herkese açık olması, üçüncü kişilere özgün oyunu yeniden yayımlama, satma, dağıtma veya kendi yapımları olarak sunma izni verildiği anlamına gelmez. Bu bildirim açık kaynak lisansı değildir. GitHub hizmet şartlarından doğan görüntüleme ve fork hakları, uygulanabilir yasal istisnalar ve daha önce geçerli biçimde verilmiş izinler saklıdır.
+
+Üçüncü taraf kütüphaneleri, modeller, dokular, yazı tipleri ve diğer materyaller kendi lisansları ve hak sahiplerinin koşullarına tabidir. Bu bildirim bunların lisanslarını değiştirmez ve üçüncü taraf içeriği üzerinde hak iddiası oluşturmaz. Kaynak dosyalarındaki telif ve lisans bildirimleri korunmalıdır.
+
+Resmî oyun: https://maxxusta-svg.github.io/ayd-nl-k-diyar/
+Geliştirici: https://github.com/maxxusta-svg
+İletişim: https://maxxusta-svg.github.io/ayd-nl-k-diyar/contact.html

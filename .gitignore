@@ -1,0 +1,17 @@
+# Android signing material and private credentials
+*.keystore
+*.jks
+*.p12
+*.pfx
+*.pem
+*.key
+signing-key-info*.txt
+key.properties
+keystore.properties
+local.properties
+.env
+.env.*
+!.env.example
+# Android release packages (not required by GitHub Pages)
+*.apk
+*.aab
